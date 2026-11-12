@@ -26,7 +26,12 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           script: |
             const username = 'johnnyshut';
+            const excludedOwners = new Set([username, 'yellow-hammer']);
             const repos = new Map();
+
+            function isExcludedOwner(login) {
+              return excludedOwners.has(String(login || '').toLowerCase());
+            }
             
             try {
               const prQuery = `
@@ -60,7 +65,7 @@ jobs:
               let prCursor = null;
               let hasMorePRs = true;
               let prPage = 0;
-              const maxPRPages = 5;
+              const maxPRPages = 20;
               
               while (hasMorePRs && prPage < maxPRPages) {
                 try {
@@ -78,7 +83,7 @@ jobs:
                         const repoName = pr.repository.nameWithOwner;
                         const owner = pr.repository.owner.login;
                         
-                        if (owner !== username) {
+                        if (!isExcludedOwner(owner)) {
                           if (!repos.has(repoName)) {
                             repos.set(repoName, {
                               name: repoName,
@@ -140,7 +145,7 @@ jobs:
               let issueCursor = null;
               let hasMoreIssues = true;
               let issuePage = 0;
-              const maxIssuePages = 3;
+              const maxIssuePages = 20;
               
               while (hasMoreIssues && issuePage < maxIssuePages) {
                 try {
@@ -158,7 +163,7 @@ jobs:
                         const repoName = issue.repository.nameWithOwner;
                         const owner = issue.repository.owner.login;
                         
-                        if (owner !== username) {
+                        if (!isExcludedOwner(owner)) {
                           if (!repos.has(repoName)) {
                             repos.set(repoName, {
                               name: repoName,
@@ -208,7 +213,7 @@ jobs:
             let markdown = '';
             if (sortedRepos.length > 0) {
               markdown = '| Репозиторий | Описание | ⭐ | Язык |\n';
-              markdown += '|-------------|----------|----|------|\n';
+              markdown += '| ----------- | -------- | -- | ---- |\n';
               
               for (const repo of sortedRepos) {
                 const desc = repo.description.length > 50 
@@ -250,7 +255,7 @@ jobs:
               const reposMarkdown = process.env.REPOS_MARKDOWN || '';
               const reposCount = process.env.REPOS_COUNT || '0';
               
-              const newSection = `\n\n[![Contributed Repos](https://img.shields.io/badge/контрибьютор%20в-${reposCount}%20проектах-blue)](https://github.com/search?q=author%3Ajohnnyshut+-user%3Ajohnnyshut&type=pullrequests)\n\n${reposMarkdown}\n\n`;
+              const newSection = `\n\n[![Contributed Repos](https://img.shields.io/badge/контрибьютор%20в-${reposCount}%20проектах-blue)](https://github.com/search?q=author%3Ajohnnyshut+-user%3Ajohnnyshut+-user%3Ayellow-hammer&type=pullrequests)\n\n${reposMarkdown}\n\n`;
               
               readme = before + newSection + after;
               

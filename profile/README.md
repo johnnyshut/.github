@@ -55,30 +55,30 @@
 
 | Репозиторий | Описание | ⭐ | Язык |
 | ----------- | -------- | -- | ---- |
-| [1c-syntax/bsl-language-server](https://github.com/1c-syntax/bsl-language-server) | Реализация Language Server Protocol для языка 1C (... | 505 | Java |
-| [vanessa-opensource/vanessa-runner](https://github.com/vanessa-opensource/vanessa-runner) | утилита автоматизации базовых операций разработчик... | 283 | 1C Enterprise |
-| [nixel2007/opentelemetry-v8-logs](https://github.com/nixel2007/opentelemetry-v8-logs) | Без описания | 11 | 1C Enterprise |
-| [1c-syntax/mdclasses](https://github.com/1c-syntax/mdclasses) | Разбор метаданных конфигураций, расширений и т.д. ... | 69 | Java |
-| [firstBitMarksistskaya/jenkins-lib](https://github.com/firstBitMarksistskaya/jenkins-lib) | Jenkins shared library для 1С:Предприятие 8 | 215 | Groovy |
-| [infina15/oproxy](https://github.com/infina15/oproxy) | TCP прокси-сервер хранилища конфигураций 1С | 77 | 1C Enterprise |
+| [1c-syntax/bsl-language-server](https://github.com/1c-syntax/bsl-language-server) | Реализация Language Server Protocol для языка 1C (... | 518 | Java |
+| [vanessa-opensource/vanessa-runner](https://github.com/vanessa-opensource/vanessa-runner) | утилита автоматизации базовых операций разработчик... | 284 | 1C Enterprise |
+| [nixel2007/opentelemetry-v8-logs](https://github.com/nixel2007/opentelemetry-v8-logs) | Без описания | 13 | 1C Enterprise |
+| [1c-syntax/mdclasses](https://github.com/1c-syntax/mdclasses) | Разбор метаданных конфигураций, расширений и т.д. ... | 71 | Java |
+| [firstBitMarksistskaya/jenkins-lib](https://github.com/firstBitMarksistskaya/jenkins-lib) | Jenkins shared library для 1С:Предприятие 8 | 217 | Groovy |
+| [infina15/oproxy](https://github.com/infina15/oproxy) | TCP прокси-сервер хранилища конфигураций 1С | 78 | 1C Enterprise |
 | [nixel2007/mutatos](https://github.com/nixel2007/mutatos) | Мутационное тестирование для OneScript: ломает код... | 7 | 1C Enterprise |
-| [zerobig/vscode-1c-metadata-viewer](https://github.com/zerobig/vscode-1c-metadata-viewer) | Вывод дерева метаданных конфигурации 1С и открытие... | 266 | TypeScript |
+| [zerobig/vscode-1c-metadata-viewer](https://github.com/zerobig/vscode-1c-metadata-viewer) | Вывод дерева метаданных конфигурации 1С и открытие... | 268 | TypeScript |
 | [akpaevj/onec-debug-adapter](https://github.com/akpaevj/onec-debug-adapter) | Без описания | 92 | C# |
 | [autumn-library/autumn-library.github.io](https://github.com/autumn-library/autumn-library.github.io) | Без описания | 6 | TypeScript |
-| [cpr1c/tools_ui_1c](https://github.com/cpr1c/tools_ui_1c) | Универсальные инструменты 1С для управляемых форм | 1155 | 1C Enterprise |
-| [EvilBeaver/OneScript](https://github.com/EvilBeaver/OneScript) | Исполняющая среда скриптов на языке 1С | 590 | C# |
-| [oscript-library/opm](https://github.com/oscript-library/opm) | Пакетный менеджер OneScript | 86 | 1C Enterprise |
+| [cpr1c/tools_ui_1c](https://github.com/cpr1c/tools_ui_1c) | Универсальные инструменты 1С для управляемых форм | 1162 | 1C Enterprise |
+| [EvilBeaver/OneScript](https://github.com/EvilBeaver/OneScript) | Исполняющая среда скриптов на языке 1С | 589 | C# |
+| [oscript-library/opm](https://github.com/oscript-library/opm) | Пакетный менеджер OneScript | 87 | 1C Enterprise |
 | [zerobig/swagger-1c](https://github.com/zerobig/swagger-1c) | Документация HTTP сервисов в 1С при помощи swagger | 117 | 1C Enterprise |
 | [1c-syntax/vsc-language-1c-bsl](https://github.com/1c-syntax/vsc-language-1c-bsl) | Syntax definition rules for 1C:Enterprise 8 in VSC | 197 | TypeScript |
-| [Nivanchenko/bootstrapper](https://github.com/Nivanchenko/bootstrapper) | Многофункциональный набор инструментов для 1С разр... | 106 | CSS |
-| [oscript-library/gitsync](https://github.com/oscript-library/gitsync) | Синхронизация хранилища 1С с репозиторием git | 344 | 1C Enterprise |
-| [1c-syntax/1c-syntax](https://github.com/1c-syntax/1c-syntax) | Syntax definition rules for 1C:Enterprise 8 in Tex... | 144 | 1C Enterprise |
+| [Nivanchenko/bootstrapper](https://github.com/Nivanchenko/bootstrapper) | Многофункциональный набор инструментов для 1С разр... | 105 | CSS |
+| [oscript-library/gitsync](https://github.com/oscript-library/gitsync) | Синхронизация хранилища 1С с репозиторием git | 347 | 1C Enterprise |
+| [1c-syntax/1c-syntax](https://github.com/1c-syntax/1c-syntax) | Syntax definition rules for 1C:Enterprise 8 in Tex... | 145 | 1C Enterprise |
 | [astrizhachuk/1c-extension-pack](https://github.com/astrizhachuk/1c-extension-pack) | A collection of extensions for 1C (BSL) Developmen... | 3 | N/A |
-| [devicons/devicon](https://github.com/devicons/devicon) | Set of icons representing programming languages, d... | 11869 | CSS |
-| [EclipseFdn/open-vsx.org](https://github.com/EclipseFdn/open-vsx.org) | Source of open-vsx.org | 421 | Python |
-| [OpenBSL/OpenYellow](https://github.com/OpenBSL/OpenYellow) | OpenYellow - агрегатор Open-source проектов для пл... | 37 | 1C Enterprise |
+| [devicons/devicon](https://github.com/devicons/devicon) | Set of icons representing programming languages, d... | 11884 | CSS |
+| [EclipseFdn/open-vsx.org](https://github.com/EclipseFdn/open-vsx.org) | Source of open-vsx.org | 425 | Python |
+| [OpenBSL/OpenYellow](https://github.com/OpenBSL/OpenYellow) | OpenYellow - агрегатор Open-source проектов для пл... | 39 | 1C Enterprise |
 | [oscript-library/v8runner](https://github.com/oscript-library/v8runner) | Управление запуском 1С из командной строки | 136 | 1C Enterprise |
-| [vanessa-opensource/add](https://github.com/vanessa-opensource/add) | Разработка с управляемым качеством на 1С | 383 | 1C Enterprise |
+| [vanessa-opensource/add](https://github.com/vanessa-opensource/add) | Разработка с управляемым качеством на 1С | 385 | 1C Enterprise |
 | [1C-CPM/VA-Tests-UH32](https://github.com/1C-CPM/VA-Tests-UH32) | Сценарные тесты для конфигурации 1С:Управление Хол... | 9 | Gherkin |
 
 
